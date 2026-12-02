@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "gymsoft": {
+      "command": "dotnet",
+      "args": [
+        "/absolute/path/to/legacy-soap-mcp/src/LegacySoapMcp/bin/Release/net8.0/legacy-soap-mcp.dll",
+        "--wsdl", "http://localhost:5080/GymService.asmx?wsdl",
+        "--overrides", "/absolute/path/to/legacy-soap-mcp/overrides.example.json"
+      ],
+      "env": { "MCP_READ_ONLY": "false" }
+    }
+  }
+}

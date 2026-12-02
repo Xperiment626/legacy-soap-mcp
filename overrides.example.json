@@ -1,0 +1,6 @@
+{
+  "GetMember": { "description": "Get one member's profile (name, email, home club) by numeric member id. Use search_members first if you only have a name." },
+  "GetMembershipStatus": { "description": "Plan, status (Active/Expired) and expiry date for a member. Check this before booking." },
+  "ListClasses": { "description": "Classes scheduled on a date (YYYY-MM-DD) with coach, start time and spots left." },
+  "GetInvoices": { "description": "A member's invoices. Set onlyUnpaid=true to list what they still owe." }
+}
