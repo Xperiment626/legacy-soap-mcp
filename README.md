@@ -2,6 +2,8 @@
 
 [![ci](https://github.com/Xperiment626/legacy-soap-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Xperiment626/legacy-soap-mcp/actions/workflows/ci.yml)
 
+**Interactive demo (runs in the browser, no API calls):** https://xperiment626.github.io/ai-demos/mcp.html
+
 **Let Claude work with an old SOAP/ASMX system without rewriting it.**
 
 `legacy-soap-mcp` reads a service's WSDL and exposes every operation as a [Model Context Protocol](https://modelcontextprotocol.io) tool, so Claude Desktop, Claude Code or any MCP client can search records, check status and (with confirmation) make changes in a legacy .NET Framework system.
